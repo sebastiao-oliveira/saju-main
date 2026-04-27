@@ -1,0 +1,519 @@
+@import '../../../variables.scss';
+@import url('https://fonts.googleapis.com/css2?family=Vibur&display=swap');
+
+.containerMain{
+    display: flex;
+    flex-direction: column;
+    max-width: 1300px;
+    margin: 50px auto;
+    font-family: 'Roboto slab';
+}
+
+.infoDutyHeader{
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    font-family: 'Roboto';
+    
+    .tags{
+        display: flex;
+        flex-direction: row;
+        column-gap: 40px;
+        margin-bottom: 20px;
+    }
+
+    div{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        background-color: $primary-color-dark;
+        color: $light-color;
+        padding: 10px 15px;
+        border-radius: 20px;
+    }
+
+    svg{
+        width: 28px;
+        height: 28px;
+        margin-right: 20px;
+    }
+}
+
+.triunvirateTitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 50px;
+    position: absolute;
+    left: 0%;
+    transform: translateY(196px);
+    font-family: 'Roboto';
+    background-color: $primary-color-dark;
+    color: $light-color;
+}
+
+.containerCards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1074px;
+    gap: 20px;
+    margin: 80px auto;
+}
+
+.detailsTriunvirateCard{
+    display: flex;
+    flex-direction: column;
+    width: 526px;
+    max-height: 700px;
+    background-color: rgba(15, 8, 77, 0.05);
+    border: 5px solid $primary-color-dark;
+    font-family: 'Roboto';
+
+    .tagTs{
+        width: 14%;
+        font-family: 'Vibur';
+        font-weight: normal;
+        color: $light-color;
+        background-color: $primary-color-dark;
+        border-radius: 0px 0px 30px 0px;
+        padding: 10px;
+    }
+}
+
+.areaBtns{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    margin-bottom: 20px;
+
+    .btnsCard{
+        width: 200px;
+        background-color: $primary-color;
+        color: $light-color;
+        font-size: 20px;
+        font-family: 'Roboto';
+        font-weight: 700;
+        padding: 10px 20px;
+        border-radius: 20px;
+        border: 0;
+        margin-top: auto;
+    }
+}
+
+.contentCard{
+    display: flex;
+    flex-direction: column;
+    margin: 10px auto;
+    flex: 1;
+
+    h6{
+        color: $primary-color-dark;
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    h6.monitorTitle{
+        margin-top: 40px;        
+    }
+
+    h6.assistidosTitle{
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+
+    p{
+        font-size: 20px;
+        margin-top: 10px;
+    }
+
+    p.contentMonitor{
+        margin-top: 0px;
+        margin-bottom: 16px;
+        font-style: italic;
+    }
+}
+
+.containerEditTriunvirate{
+    display: flex;
+    flex-direction: column;
+    grid-column: 1/3;
+    margin: 40px 0;
+
+    .areaInputEditTriunvirate{
+        display: flex;
+        flex-direction: column;
+        margin-top: 5px;
+    
+        p{
+            font-size: 14px;
+            font-weight: 700;
+            margin-left: 15px;
+        }
+    
+        button{
+            font-family: 'Roboto';
+            font-weight: 700;
+            background-color: $primary-color;
+            height: 50px;
+            border-radius: 20px;
+            margin-left: 20px;
+        }
+    
+        input{
+            height: 50px;
+            font-size: 16px;
+            color: #777;
+            border-radius: 5px;
+        }
+    
+    }
+}
+
+.labelInputSajuano{
+    input{
+        width: 68%;
+    }
+
+    button{
+        width: 30%;
+    }
+}
+
+
+.containerEditDuty{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+    margin-bottom: 40px;    
+}
+
+.containerInputs{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+    
+    .labelInput{
+        display: flex;
+        flex-direction: column;
+        font-family: 'Roboto';
+
+        span{
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            margin-left: 15px;
+        }
+        
+        input{
+            width: 200px;
+            height: 50px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            font-size: 16px;
+            padding: 0 15px;
+        }
+
+        .inputCoordinator{
+            width: 400px;
+        }
+    }
+}
+
+.containerButtons{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    button{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 23%;
+        height: 43px;
+        padding: 10px 20px;
+        border-radius: 20px;
+        color: $primary-color;
+        background-color: transparent;
+        border: 2px solid $primary-color;
+        font-family: 'Roboto';
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    button.saveDuty{
+        background-color: $primary-color;
+        color: $light-color;
+    }
+
+    svg{
+       width: 25px; 
+       height: 25px;
+       margin-right: 8px;
+    }
+}
+
+.modalAddTriunvirato {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+
+    h4 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    form {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+
+        button {
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-family: 'Roboto Slab';
+            
+            &[type="submit"] {
+                background-color: $primary-color;
+                color: white;
+            }
+
+            &[type="button"] {
+                background-color: #ccc;
+                color: black;
+            }
+        }
+    }
+}
+
+.modalEditTriunvirato {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+    width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    h4 {
+        margin-bottom: 20px;
+        text-align: center;
+        font-family: 'Roboto Slab';
+    }
+
+    .modalHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+
+        .deleteBtn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Roboto Slab';
+
+            &:hover {
+                background-color: #cc0000;
+            }
+
+            svg {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    }
+
+    .formGroup {
+        margin-bottom: 20px;
+
+        label {
+            display: block;
+            margin-bottom: 15px;
+
+            span {
+                display: block;
+                margin-bottom: 5px;
+                font-weight: bold;
+                font-family: 'Roboto';
+            }
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Roboto';
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        small {
+            display: block;
+            margin-top: 4px;
+            color: #666;
+            font-size: 12px;
+            font-style: italic;
+        }
+
+        .memberSelect {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Roboto';
+
+            &[multiple] {
+                height: 200px;
+            }
+
+            option {
+                padding: 8px;
+                
+                &:hover {
+                    background-color: $primary-color;
+                    color: white;
+                }
+            }
+        }
+    }
+
+    .modalButtons {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+
+        button {
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-family: 'Roboto Slab';
+            
+            &[type="submit"] {
+                background-color: $primary-color;
+                color: white;
+            }
+
+            &[type="button"] {
+                background-color: #ccc;
+                color: black;
+            }
+        }
+
+        .saveBtn {
+            background-color: $primary-color;
+            color: white;
+            
+            &:hover {
+                background-color: darken($primary-color, 10%);
+            }
+        }
+
+        .cancelBtn {
+            background-color: #ccc;
+            
+            &:hover {
+                background-color: #999;
+            }
+        }
+    }
+}
+
+.modalDeleteConfirm {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+
+    .modalContent {
+        text-align: center;
+
+        h4 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        .modalActions {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+
+            .confirmBtn {
+                background-color: $primary-color;
+                color: $light-color;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            .cancelBtn {
+                background-color: #ccc;
+                color: #333;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        }
+    }
+}
+
+.memberSelect {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Roboto';
+    min-height: 100px;
+    
+    &[multiple] {
+        height: 200px;
+    }
+
+    option {
+        padding: 8px;
+        
+        &:hover {
+            background-color: $primary-color;
+            color: white;
+        }
+    }
+}

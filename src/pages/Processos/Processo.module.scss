@@ -1,0 +1,577 @@
+.containerMain {
+    padding: 2rem 1rem;
+    background-color: #f5f5f5;
+    min-height: calc(100vh - 120px);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    .addButton {
+        background-color: #800100; // Alterado de azul para #800100
+        color: white;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #660100; // Alterado de azul para #660100
+        }
+    }
+}
+
+.searchContainer {
+    margin-bottom: 2rem;
+    .searchBox {
+        display: flex;
+        align-items: center;
+        background: white;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        border: 1px solid #ddd;
+        max-width: 400px;
+
+        input {
+            border: none;
+            outline: none;
+            margin-left: 0.5rem;
+            width: 100%;
+        }
+    }
+}
+
+.tableContainer {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    overflow-x: auto;
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f8f8f8;
+            font-weight: 600;
+        }
+
+        .actions {
+            display: flex;
+            gap: 0.5rem;
+
+            button {
+                background: none;
+                border: none;
+                cursor: pointer;
+                padding: 0.25rem;
+                color: #666;
+
+                &:hover {
+                    color: #800100;
+                }
+            }
+        }
+
+        th, td {
+            &:nth-child(5) {  // Document links column
+                min-width: 200px;
+            }
+        }
+    }
+}
+
+.formContainer {
+    width: 95%;
+    max-width: 800px;
+    margin: 0 15px;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    .searchAssistido {
+        margin-bottom: 1rem;
+        
+        input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            
+            &:focus {
+                border-color: #800100;
+                outline: none;
+            }
+        }
+    }
+
+    .assistidoInfo {
+        background: #f8f8f8;
+        padding: 1rem;
+        border-radius: 4px;
+        margin-bottom: 1rem;
+
+        p {
+            margin: 0.25rem 0;
+        }
+    }
+
+    input:disabled, select:disabled {
+        background-color: #f5f5f5;
+        cursor: not-allowed;
+    }
+
+    button:disabled {
+        background-color: #cccccc;
+        cursor: not-allowed;
+
+        &:hover {
+            background-color: #cccccc;
+        }
+    }
+
+    textarea {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-size: 1rem;
+        resize: vertical;
+        min-height: 100px;
+    }
+
+    .documentSection {
+        margin-top: 1rem;
+        padding: 1rem;
+        background-color: #f8f8f8;
+        border-radius: 4px;
+
+        h4 {
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .fileUpload {
+            label {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                padding: 0.5rem 1rem;
+                background-color: #800100;
+                color: white;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 0.9rem;
+
+                &:hover {
+                    background-color: #660100;
+                }
+            }
+
+            input[type="file"] {
+                display: none;
+            }
+        }
+
+        .documentList {
+            margin-top: 1rem;
+
+            .documentItem {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0.5rem;
+                background-color: white;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                margin-bottom: 0.5rem;
+
+                button {
+                    background: none;
+                    border: none;
+                    color: #666;
+                    cursor: pointer;
+                    padding: 0.25rem;
+
+                    &:hover {
+                        color: #800100;
+                    }
+                }
+            }
+        }
+    }
+
+    .editHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid #eee;
+
+        .processInfo {
+            span {
+                display: block;
+                color: #666;
+                margin-top: 0.5rem;
+            }
+        }
+    }
+
+    .twoColumns {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .documentSection {
+        background: #f8f8f8;
+        border-radius: 8px;
+        padding: 1.5rem;
+        margin: 1rem 0;
+
+        h4 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #333;
+            margin-bottom: 1rem;
+
+            svg {
+                color: #800100;
+            }
+        }
+
+        .fileUpload {
+            label {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 0.5rem;
+                width: 100%;
+                padding: 1rem;
+                background-color: white;
+                border: 2px dashed #800100;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: all 0.3s ease;
+
+                &:hover {
+                    background-color: #fff3f3;
+                }
+            }
+        }
+
+        .documentList {
+            margin-top: 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+
+            .documentItem {
+                background: white;
+                padding: 0.75rem;
+                border-radius: 6px;
+                border: 1px solid #ddd;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+                .docInfo {
+                    display: flex;
+                    flex-direction: column;
+                    
+                    .docName {
+                        font-weight: 500;
+                        margin-bottom: 0.25rem;
+                    }
+                    
+                    .docMeta {
+                        font-size: 0.75rem;
+                        color: #666;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.documentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    background: white;
+    padding: 1rem;
+    border-radius: 4px;
+
+    input[type="text"] {
+        padding: 0.75rem;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        
+        &:focus {
+            border-color: #800100;
+            outline: none;
+        }
+    }
+
+    input[type="file"] {
+        padding: 0.5rem;
+        border: 1px dashed #ddd;
+        border-radius: 4px;
+        background: #f8f8f8;
+        
+        &:hover {
+            border-color: #800100;
+        }
+    }
+
+    button {
+        background-color: #800100; // Alterado de azul para #800100
+        color: white;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #660100; // Alterado de azul para #660100
+        }
+    }
+}
+
+.documentForm {
+    margin-bottom: 1.5rem;
+    
+    .fileUploadContainer {
+        display: grid;
+        grid-template-columns: 2fr 1.5fr 1fr;
+        gap: 1rem;
+        align-items: start;
+
+        input[type="text"] {
+            padding: 0.75rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            width: 100%;
+            
+            &:focus {
+                border-color: #800100;
+                outline: none;
+            }
+        }
+
+        .fileInput {
+            position: relative;
+            
+            label {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                padding: 0.75rem;
+                background: #f8f8f8;
+                border: 1px dashed #800100;
+                border-radius: 4px;
+                cursor: pointer;
+                width: 100%;
+                justify-content: center;
+                
+                &:hover {
+                    background: #fff3f3;
+                }
+            }
+
+            input[type="file"] {
+                display: none;
+            }
+        }
+
+        button {
+            padding: 0.75rem;
+            background: #800100; // Alterado de azul para #800100
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+
+            &:hover {
+                background: #660100; // Alterado de azul para #660100
+            }
+        }
+    }
+}
+
+.documentList {
+    margin-top: 1rem;
+
+    .documentItem {
+        background: white;
+        padding: 1rem;
+        border-radius: 6px;
+        border: 1px solid #ddd;
+        margin-bottom: 0.75rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        .docInfo {
+            flex: 1;
+            
+            .docName {
+                font-weight: 600;
+                display: block;
+                margin-bottom: 0.25rem;
+            }
+
+            .docPath {
+                color: #666;
+                font-size: 0.9rem;
+                display: block;
+                margin-bottom: 0.5rem;
+            }
+
+            .docActions {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+
+                .docLink {
+                    color: #800100;
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    gap: 0.5rem;
+                    font-size: 0.9rem;
+
+                    &:hover {
+                        text-decoration: underline;
+                    }
+                }
+
+                .docMeta {
+                    font-size: 0.85rem;
+                    color: #666;
+                }
+            }
+        }
+
+        .removeButton {
+            background: none;
+            border: none;
+            color: #666;
+            cursor: pointer;
+            padding: 0.25rem;
+            font-size: 1.1rem;
+
+            &:hover {
+                color: #800100;
+            }
+        }
+    }
+}
+
+.docLink {
+    background: none;
+    border: none;
+    color: #800100;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+    padding: 0;
+    cursor: pointer;
+    text-align: left;
+
+    &:hover {
+        color: #660100;
+    }
+}
+
+.documentLinks {
+    .documentCount {
+        color: #666;
+        font-size: 0.85rem;
+        display: block;
+        margin-bottom: 0.25rem;
+    }
+
+    .linksList {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+
+        .docLink {
+            color: #800100;
+            text-decoration: none;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+
+            &:hover {
+                text-decoration: underline;
+            }
+
+            &:before {
+                content: '📎';
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+
+        .addButton {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+
+    .tableContainer {
+        overflow-x: auto;
+        
+        table {
+            min-width: 600px;
+        }
+    }
+
+    .formContainer {
+        form {
+            input, select, button {
+                width: 100%;
+            }
+        }
+
+        .twoColumns {
+            grid-template-columns: 1fr;
+        }
+
+        .documentList {
+            grid-template-columns: 1fr;
+        }
+    }
+}
